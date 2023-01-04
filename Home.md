@@ -1,0 +1,3 @@
+Welcome to the PythonProblem-Code-with-Harry wiki!
+It's just a page where i'm going to post my solved probems...
+
